@@ -2,7 +2,7 @@
 
 The files that the app Hazina downloads when a person asks for them. Hazina has songs and books for Christians.
 
-There are no files yet. The dictionaries come first.
+The first release has the [English and French dictionaries](https://github.com/bbibentyo/hazina-library/releases/tag/dictionaries-1).
 
 ## Where the files are
 
@@ -14,7 +14,7 @@ Each file keeps the licence of its source. The release notes name the sources of
 
 | File | Sources | Licence |
 |---|---|---|
-| English dictionary | Webster's Revised Unabridged Dictionary, 1913 | Public domain |
+| English dictionary | Webster's Unabridged Dictionary, 1913, from an electronic copy with some later additions | Public domain (the text of 1913) |
 | | [Open English WordNet](https://en-word.net/), from Princeton WordNet | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the [WordNet License](https://wordnet.princeton.edu/license-and-commercial-use) |
 | French dictionary | [Wiktionnaire](https://fr.wiktionary.org/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
