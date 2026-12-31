@@ -2,7 +2,7 @@
 
 The files that the app Hazina downloads when a person asks for them. Hazina has songs and books for Christians.
 
-The newest [English and French dictionaries](https://github.com/bbibentyo/hazina-library/releases/tag/dictionaries-2) are in release 2. [Release 1](https://github.com/bbibentyo/hazina-library/releases/tag/dictionaries-1) stays for older versions of the app.
+The newest [English and French dictionaries](https://github.com/bbibentyo/hazina-library/releases/tag/dictionaries-3) are in release 3. [Release 2](https://github.com/bbibentyo/hazina-library/releases/tag/dictionaries-2) and [release 1](https://github.com/bbibentyo/hazina-library/releases/tag/dictionaries-1) stay for older versions of the app.
 
 ## Where the files are
 
