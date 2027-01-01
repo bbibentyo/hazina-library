@@ -1,0 +1,82 @@
+{
+ "format": 1,
+ "songbooks": [
+  {
+   "id": "1c895bb5-9398-58af-a560-cdf799884598",
+   "version": 4,
+   "language": "en",
+   "name": "Classical Hymns",
+   "songs": 228,
+   "file": "en-classical-hymns.sqlite",
+   "size": 466944,
+   "sha256": "620ac3d7cb8237c2a69f8391d527e6425753d51bc7d0cf6c81cb29d86cb7f26a",
+   "url": "https://github.com/bbibentyo/hazina-library/releases/download/songbooks-1/en-classical-hymns.sqlite"
+  },
+  {
+   "id": "a866d41c-a3a6-5269-befb-2fa65612ada2",
+   "version": 3,
+   "language": "fr",
+   "name": "Cantiques de Goma",
+   "songs": 303,
+   "file": "fr-cantiques-de-goma.sqlite",
+   "size": 577536,
+   "sha256": "976e0edd9a3e45fc810a9556cc7c0bcae7d68c89ea5a17b55145446fd99aaa67",
+   "url": "https://github.com/bbibentyo/hazina-library/releases/download/songbooks-1/fr-cantiques-de-goma.sqlite"
+  },
+  {
+   "id": "1f61f541-b218-5d0a-8d70-16263e3aa1da",
+   "version": 3,
+   "language": "fr",
+   "name": "Chants français",
+   "songs": 357,
+   "file": "fr-chants-francais.sqlite",
+   "size": 966656,
+   "sha256": "200aead35f4f37ccad2be6df96a2ed08f957a537bd58ed6076efc0743cf510cd",
+   "url": "https://github.com/bbibentyo/hazina-library/releases/download/songbooks-1/fr-chants-francais.sqlite"
+  },
+  {
+   "id": "698039a0-c45a-545b-810b-2d64e3d2b1d0",
+   "version": 2,
+   "language": "fr",
+   "name": "Crois seulement",
+   "songs": 226,
+   "file": "fr-crois-seulement.sqlite",
+   "size": 507904,
+   "sha256": "6f931d2ecf4a24940b9fbd9b5bf5c9562c8fc0550cfa379ac70487978bb90c6e",
+   "url": "https://github.com/bbibentyo/hazina-library/releases/download/songbooks-1/fr-crois-seulement.sqlite"
+  },
+  {
+   "id": "30037cca-f536-5806-968a-864d39417a9c",
+   "version": 3,
+   "language": "fr",
+   "name": "Shekinah Tabernacle",
+   "songs": 210,
+   "file": "fr-shekinah-tabernacle.sqlite",
+   "size": 352256,
+   "sha256": "98afd1927653535400b0afc6c9b78567027e5aabdffad6dfcab7d5f5d45874ca",
+   "url": "https://github.com/bbibentyo/hazina-library/releases/download/songbooks-1/fr-shekinah-tabernacle.sqlite"
+  },
+  {
+   "id": "87c015d7-4e24-5656-868e-55e347f9ba06",
+   "version": 3,
+   "language": "ln",
+   "name": "Nzembo ya Lingala",
+   "songs": 228,
+   "file": "ln-nzembo-ya-lingala.sqlite",
+   "size": 491520,
+   "sha256": "ee194985360edd5bcbef0d3ec71e541cddc6d44e050c55d4c523719d3a3b63ec",
+   "url": "https://github.com/bbibentyo/hazina-library/releases/download/songbooks-1/ln-nzembo-ya-lingala.sqlite"
+  },
+  {
+   "id": "c752bcae-ad66-5cee-bf39-e2ad8fbbc5dc",
+   "version": 2,
+   "language": "sw",
+   "name": "Nyimbo za Wokovu",
+   "songs": 360,
+   "file": "sw-nyimbo-za-wokovu.sqlite",
+   "size": 585728,
+   "sha256": "58c227d7130d241991b27111087e8c08086770896928d14d16d93e77867683c8",
+   "url": "https://github.com/bbibentyo/hazina-library/releases/download/songbooks-1/sw-nyimbo-za-wokovu.sqlite"
+  }
+ ]
+}

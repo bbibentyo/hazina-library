@@ -6,6 +6,8 @@ The newest [English and French dictionaries](https://github.com/bbibentyo/hazina
 
 The books are in releases with the name `books-` and a number. The list [books.json](books.json) has the address, the size and the SHA-256 of each book. The app reads this list only when a person taps "Check for new books".
 
+The songbooks are in releases with the name `songbooks-` and a number. Their list is [songbooks.json](songbooks.json).
+
 ## Where the files are
 
 Each file is in a release of this repository. A release never changes after its publication. A newer file comes in a new release.
