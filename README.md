@@ -22,6 +22,7 @@ Each file keeps the licence of its source. The release notes name the sources of
 | Books | Printed editions in the public domain. The notes of each release name the sources that ask for a credit | Public domain in many countries |
 | Le Pèlerinage du chrétien à la cité céleste | [French Wikisource](https://fr.wikisource.org/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Pensées, A Plain Account of Christian Perfection | [French Wikisource](https://fr.wikisource.org/) and [English Wikisource](https://en.wikisource.org/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| The 16 books of T. Austin-Sparks (release 22) | [Austin-Sparks.Net](https://www.austin-sparks.net/) | Free to share, with no change, free of charge, and with the statement of the source. They are not in the public domain |
 | Freedom of the Will | Text Creation Partnership | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
 The files are a changed form of their sources: other markup, a smaller choice of words, and a compressed format.
